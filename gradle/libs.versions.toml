@@ -2,7 +2,7 @@
 # 依赖集中管理：build.gradle.kts 里用 `libs.xxx` 引用。
 
 [versions]
-spigot-api = "1.17-R0.1-SNAPSHOT"
+spigot-api = "26.4.1-R0.1-SNAPSHOT"
 slimefun4 = "2025.1"
 guizhan-lib-plugin = "1.7.6"
 bstats = "3.2.1"
